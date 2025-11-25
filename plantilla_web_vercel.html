@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios de Mantenimiento Industrial</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f5f5f5; color: #333; }
+    header { background: #003B8E; color: #fff; padding: 20px; text-align: center; }
+    nav { display: flex; justify-content: center; gap: 20px; background: #002A66; padding: 10px 0; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    .hero { padding: 80px 20px; text-align: center; background: #f0f6ff; }
+    .hero h1 { font-size: 2.5rem; }
+    .section { max-width: 1000px; margin: 50px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h2 { color: #003B8E; }
+    footer { background: #003B8E; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    .contacto-info { line-height: 1.8; }
+    button { background:#003B8E; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer; }
+    button:hover { background:#002A66; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Servicios de Mantenimiento Industrial</h1>
+    <p>Venta de refacciones • Consumibles • Servicios técnicos</p>
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#refacciones">Refacciones</a>
+    <a href="#consumibles">Consumibles</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  
+
+  <section class="hero">
+    <h1>Soluciones Industriales Profesionales</h1>
+    <p>Mantenimiento preventivo y correctivo, suministro de refacciones y consumibles para tu operación.</p>
+    <br>
+    <a href="#contacto"><button>Solicitar Cotización</button></a>
+  </section>
+
+  <section id="servicios" class="section">
+    <h2>Servicios de Mantenimiento</h2>
+    <p>Ofrecemos soporte técnico especializado para la industria:</p>
+    <ul>
+      <li>Mantenimiento preventivo y correctivo</li>
+      <li>Diagnóstico y reparación de equipos</li>
+      <li>Instalación y ajuste de maquinaria</li>
+      <li>Lubricación industrial y análisis de fallas</li>
+    </ul>
+  </section>
+
+  <section id="refacciones" class="section">
+    <h2>Venta de Refacciones</h2>
+    <p>Refacciones para equipos industriales de múltiples marcas:</p>
+    <ul>
+      <li>Bombas hidráulicas</li>
+      <li>Sellos mecánicos</li>
+      <li>Rodamientos</li>
+      <li>Bandas, poleas y acoplamientos</li>
+    </ul>
+  </section>
+
+  <section id="consumibles" class="section">
+    <h2>Consumibles Industriales</h2>
+    <ul>
+      <li>Aceites y lubricantes</li>
+      <li>Filtros hidráulicos y neumáticos</li>
+      <li>Químicos y desengrasantes</li>
+      <li>Material eléctrico y de seguridad</li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="section">
+    <h2>Contacto</h2>
+    <p class="contacto-info">
+      📞 Teléfono: 5623694529 <br>
+      📧 Email: Emmanuelhurtado@hotmail.com <br>
+      📍 Ubicación: Morelos, México <br>
+    </p>
+    <br>
+    <button onclick="window.location.href='mailto:Emmanuelhurtado@hotmail.com'">Enviar correo</button>
+    <form action="#" method="POST" style="margin-top:30px; display:flex; flex-direction:column; gap:15px;">
+      <input type="text" name="nombre" placeholder="Tu nombre" required style="padding:12px; border:1px solid #ccc; border-radius:5px;">
+      <input type="email" name="email" placeholder="Tu correo" required style="padding:12px; border:1px solid #ccc; border-radius:5px;">
+      <textarea name="mensaje" placeholder="Escribe tu mensaje" required rows="5" style="padding:12px; border:1px solid #ccc; border-radius:5px;"></textarea>
+      <button type="submit" style="background:#003B8E; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer;">Enviar mensaje</button>
+    </form>
+
+  </section>
+
+    <section id="info" class="section">
+    <h2>Información Relevante</h2>
+    <p>Conceptos esenciales para la correcta selección y uso de lubricantes industriales:</p>
+    <h3>Grasas</h3>
+    <ul>
+      <li>Ideales para rodamientos, juntas y mecanismos con poca accesibilidad.</li>
+      <li>Ofrecen mayor permanencia y protección contra contaminantes.</li>
+      <li>Disponibles en espesores NLGI según la aplicación.</li>
+    </ul>
+
+    <h3>Aceites</h3>
+    <ul>
+      <li>Lubricación para sistemas hidráulicos, engranajes y compresores.</li>
+      <li>Viscosidades según norma ISO VG para un desempeño óptimo.</li>
+      <li>Protección contra desgaste, corrosión y oxidación.</li>
+    </ul>
+
+    <h3>Aerosoles</h3>
+    <ul>
+      <li>Aplicación rápida y precisa en puntos específicos.</li>
+      <li>Disponibles como desengrasantes, lubricantes, aflojatodo y protectores.</li>
+      <li>Útiles para mantenimiento ligero y emergente.</li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 Tu Empresa de Mantenimiento Industrial - Todos los derechos reservados
+  </footer>
+</body>
+</html>
